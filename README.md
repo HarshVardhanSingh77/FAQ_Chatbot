@@ -10,6 +10,13 @@ The system processes a user's question, compares it with questions and variation
 
 If the similarity score is below a predefined threshold, the chatbot provides a fallback response instead of returning an unrelated answer.
 
+
+## 🖥️ Demo
+
+The chatbot provides an interactive Streamlit interface where users can ask questions and receive answers from the FAQ knowledge base.
+
+![FAQ Chatbot Demo](screenshots/chatbot_demo.png)
+
 ## ✨ Features
 
 - Natural Language Processing based FAQ retrieval
