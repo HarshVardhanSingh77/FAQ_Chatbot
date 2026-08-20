@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "category": "Admissions",
+    "intent": "admission_requirements",
+    "question": "What are the admission requirements?",
+    "variations": [
+      "What qualifications do I need for admission?",
+      "Which qualifications are needed to get admission?",
+      "What are the eligibility criteria?"
+    ],
+    "answer": "Students must meet the required academic qualifications and eligibility criteria for the selected program."
+  },
+  {
+    "id": 2,
+    "category": "Admissions",
+    "intent": "admission_application",
+    "question": "How do I apply for admission?",
+    "variations": [
+      "How can I apply?",
+      "What is the admission application process?",
+      "How do I submit my application?"
+    ],
+    "answer": "You can apply by completing the admission application form and submitting the required documents."
+  },
+  {
+    "id": 3,
+    "category": "Admissions",
+    "intent": "admission_dates",
+    "question": "When does the admission process start?",
+    "variations": [
+      "When do admissions open?",
+      "When can I apply for admission?",
+      "What are the admission dates?"
+    ],
+    "answer": "Admission dates depend on the academic intake. Please check the official admission schedule for the current intake."
+  },
+  {
+    "id": 4,
+    "category": "Admissions",
+    "intent": "admission_documents",
+    "question": "What documents are required for admission?",
+    "variations": [
+      "Which documents do I need?",
+      "What paperwork is required for admission?",
+      "Which certificates should I submit?"
+    ],
+    "answer": "Required documents generally include academic certificates, identification documents, photographs, and other documents specified by the admission office."
+  },
+  {
+    "id": 5,
+    "category": "Admissions",
+    "intent": "admission_deadline",
+    "question": "What happens if I miss the admission deadline?",
+    "variations": [
+      "Can I apply after the deadline?",
+      "What if I submit my application late?",
+      "Is there an extension for admission?"
+    ],
+    "answer": "Late applications may depend on availability and institutional policy. Contact the admission office for current guidance."
+  },
+
+  {
+    "id": 10,
+    "category": "Fees & Payments",
+    "intent": "tuition_fees",
+    "question": "How much are the tuition fees?",
+    "variations": [
+      "How much do I have to pay for tuition?",
+      "What is the tuition cost?",
+      "What does the course cost?"
+    ],
+    "answer": "Tuition fees vary depending on the program. Please check the current fee structure for your selected course."
+  },
+  {
+    "id": 11,
+    "category": "Fees & Payments",
+    "intent": "fee_payment",
+    "question": "How can I pay my fees?",
+    "variations": [
+      "What payment methods can I use?",
+      "How do I make a fee payment?",
+      "Where can I pay my tuition fees?"
+    ],
+    "answer": "Fees can be paid through the payment methods provided by the institution. Check the official fee payment portal for available options."
+  },
+  {
+    "id": 12,
+    "category": "Fees & Payments",
+    "intent": "fee_installment",
+    "question": "Can I pay my fees in installments?",
+    "variations": [
+      "Can I split my tuition fee into installments?",
+      "Is installment payment available?",
+      "Can I pay the fees monthly?"
+    ],
+    "answer": "Installment options depend on the institution's fee policy. Please contact the accounts office for current information."
+  },
+
+  {
+    "id": 18,
+    "category": "Examinations",
+    "intent": "exam_timetable",
+    "question": "Where can I find the exam timetable?",
+    "variations": [
+      "Where can I see my exam dates?",
+      "When are my exams?",
+      "Where is the examination schedule?"
+    ],
+    "answer": "The examination timetable is normally published through the student portal or the examination office."
+  },
+
+  {
+    "id": 24,
+    "category": "Library",
+    "intent": "library_timings",
+    "question": "What are the library timings?",
+    "variations": [
+      "What time does the library close?",
+      "When is the library open?",
+      "What are the library hours?"
+    ],
+    "answer": "Library opening hours depend on the institution's schedule. Please check the latest library timetable."
+  },
+
+  {
+    "id": 27,
+    "category": "Hostel",
+    "intent": "hostel_accommodation",
+    "question": "Does the college provide hostel accommodation?",
+    "variations": [
+      "Does the college provide hostel rooms?",
+      "Can I stay in the hostel?",
+      "Is hostel accommodation available?"
+    ],
+    "answer": "Hostel accommodation may be available depending on capacity and eligibility. Contact the hostel office for current availability."
+  }
+]
